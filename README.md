@@ -27,4 +27,5 @@ The provided API key is included in `app.js` only to match this coursework reque
 ## Publish
 Push the project to GitHub and deploy the static site to Netlify.
 
-Published app: ADD YOUR NETLIFY URL HERE
+Published app: https://project2-ajax.netlify.app/
+https://aneeqamehdi.github.io/Workshop1/project%202%20-%20Ajax%20App/
